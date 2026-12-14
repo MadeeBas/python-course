@@ -1,0 +1,5 @@
+
+secret.key
+.venv/
+*.enc
+test.txt
